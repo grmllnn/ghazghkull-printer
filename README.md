@@ -1,4 +1,4 @@
-# Ghazghkull 2.0 — CoreXY 3D Printer Redesign
+# Ghazghkull — CoreXY 3D Printer Redesign
 
 Инженерный проект модернизации рамы и CoreXY-портала 3D-принтера **Ghazghkull 2.0** (стол `310 × 310 мм`): перевод кинематики на узлы **Voron Trident R2** (MGN12H), наращивание рамы под замкнутую термокамеру (`+190 мм` над порталом), голова **Dragon Burner + Sailfin + EBB36** и полный **sensorless homing** без концевиков.
 
