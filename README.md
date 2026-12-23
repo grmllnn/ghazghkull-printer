@@ -66,6 +66,10 @@
 |---|---|
 | ![XY_Stop_L](renders/Ghazghkull_2_0_xystop_L_iso.png) | ![XY_Stop_R](renders/Ghazghkull_2_0_xystop_iso.png) |
 
+| Привод Z: мотор, кулачковая муфта, опора `FK10` на стойках `2040` |
+|:---:|
+| ![Привод Z](renders/Ghazghkull_2_0_z_drive_iso.png) |
+
 ---
 
 ## Чертежи для изготовления (`drawings/`, 1-й угол / ЕСКД)
