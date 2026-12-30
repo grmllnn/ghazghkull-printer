@@ -712,17 +712,17 @@
     },
     {
       "name": "d89",
-      "expression": "-19 mm",
+      "expression": "-19.75 mm",
       "unit": "mm",
-      "value": -19.0,
+      "value": -19.75,
       "comment": "Crown_Angle_FL_XZ offset",
       "owner": "F2105"
     },
     {
       "name": "d90",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_FL_XZ distance",
       "owner": "F2105"
     },
@@ -760,17 +760,17 @@
     },
     {
       "name": "d99",
-      "expression": "-19 mm",
+      "expression": "-19.75 mm",
       "unit": "mm",
-      "value": -19.0,
+      "value": -19.75,
       "comment": "Crown_Angle_FR_XZ offset",
       "owner": "F2114"
     },
     {
       "name": "d100",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_FR_XZ distance",
       "owner": "F2114"
     },
@@ -808,17 +808,17 @@
     },
     {
       "name": "d109",
-      "expression": "451 mm",
+      "expression": "450.25 mm",
       "unit": "mm",
-      "value": 451.0,
+      "value": 450.25,
       "comment": "Crown_Angle_RL_XZ offset",
       "owner": "F2123"
     },
     {
       "name": "d110",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_RL_XZ distance",
       "owner": "F2123"
     },
@@ -856,17 +856,17 @@
     },
     {
       "name": "d119",
-      "expression": "451 mm",
+      "expression": "450.25 mm",
       "unit": "mm",
-      "value": 451.0,
+      "value": 450.25,
       "comment": "Crown_Angle_RR_XZ offset",
       "owner": "F2132"
     },
     {
       "name": "d120",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_RR_XZ distance",
       "owner": "F2132"
     },
@@ -904,17 +904,17 @@
     },
     {
       "name": "d129",
-      "expression": "-39 mm",
+      "expression": "-39.75 mm",
       "unit": "mm",
-      "value": -39.0,
+      "value": -39.75,
       "comment": "Crown_Angle_FL_YZ offset",
       "owner": "F2141"
     },
     {
       "name": "d130",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_FL_YZ distance",
       "owner": "F2141"
     },
@@ -952,17 +952,17 @@
     },
     {
       "name": "d139",
-      "expression": "471 mm",
+      "expression": "470.25 mm",
       "unit": "mm",
-      "value": 471.0,
+      "value": 470.25,
       "comment": "Crown_Angle_FR_YZ offset",
       "owner": "F2150"
     },
     {
       "name": "d140",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_FR_YZ distance",
       "owner": "F2150"
     },
@@ -1000,17 +1000,17 @@
     },
     {
       "name": "d149",
-      "expression": "-39 mm",
+      "expression": "-39.75 mm",
       "unit": "mm",
-      "value": -39.0,
+      "value": -39.75,
       "comment": "Crown_Angle_RL_YZ offset",
       "owner": "F2159"
     },
     {
       "name": "d150",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_RL_YZ distance",
       "owner": "F2159"
     },
@@ -1048,17 +1048,17 @@
     },
     {
       "name": "d159",
-      "expression": "471 mm",
+      "expression": "470.25 mm",
       "unit": "mm",
-      "value": 471.0,
+      "value": 470.25,
       "comment": "Crown_Angle_RR_YZ offset",
       "owner": "F2168"
     },
     {
       "name": "d160",
-      "expression": "18 mm",
+      "expression": "19.5 mm",
       "unit": "mm",
-      "value": 18.0,
+      "value": 19.5,
       "comment": "Crown_Angle_RR_YZ distance",
       "owner": "F2168"
     },
@@ -29765,7 +29765,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            1.5,
+            6.0,
             -190.0
           ],
           "fixed": true
@@ -29784,7 +29784,7 @@
           "type": "point",
           "at": [
             40.0,
-            -186.0
+            -187.0
           ],
           "fixed": true
         },
@@ -29792,8 +29792,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            7.5,
-            -186.0
+            6.0,
+            -187.0
           ],
           "fixed": true
         },
@@ -29801,8 +29801,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            4.0,
-            -182.5
+            3.0,
+            -184.0
           ],
           "fixed": true
         },
@@ -29810,7 +29810,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            4.0,
+            3.0,
             -150.0
           ],
           "fixed": true
@@ -29829,7 +29829,7 @@
           "type": "point",
           "at": [
             0.0,
-            -188.5
+            -184.0
           ],
           "fixed": true
         },
@@ -30049,7 +30049,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            448.5,
+            444.0,
             -190.0
           ],
           "fixed": true
@@ -30068,7 +30068,7 @@
           "type": "point",
           "at": [
             410.0,
-            -186.0
+            -187.0
           ],
           "fixed": true
         },
@@ -30076,8 +30076,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            442.5,
-            -186.0
+            444.0,
+            -187.0
           ],
           "fixed": true
         },
@@ -30085,8 +30085,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            446.0,
-            -182.5
+            447.0,
+            -184.0
           ],
           "fixed": true
         },
@@ -30094,7 +30094,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            446.0,
+            447.0,
             -150.0
           ],
           "fixed": true
@@ -30113,7 +30113,7 @@
           "type": "point",
           "at": [
             450.0,
-            -188.5
+            -184.0
           ],
           "fixed": true
         },
@@ -30333,7 +30333,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            1.5,
+            6.0,
             -190.0
           ],
           "fixed": true
@@ -30352,7 +30352,7 @@
           "type": "point",
           "at": [
             40.0,
-            -186.0
+            -187.0
           ],
           "fixed": true
         },
@@ -30360,8 +30360,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            7.5,
-            -186.0
+            6.0,
+            -187.0
           ],
           "fixed": true
         },
@@ -30369,8 +30369,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            4.0,
-            -182.5
+            3.0,
+            -184.0
           ],
           "fixed": true
         },
@@ -30378,7 +30378,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            4.0,
+            3.0,
             -150.0
           ],
           "fixed": true
@@ -30397,7 +30397,7 @@
           "type": "point",
           "at": [
             0.0,
-            -188.5
+            -184.0
           ],
           "fixed": true
         },
@@ -30617,7 +30617,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            448.5,
+            444.0,
             -190.0
           ],
           "fixed": true
@@ -30636,7 +30636,7 @@
           "type": "point",
           "at": [
             410.0,
-            -186.0
+            -187.0
           ],
           "fixed": true
         },
@@ -30644,8 +30644,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            442.5,
-            -186.0
+            444.0,
+            -187.0
           ],
           "fixed": true
         },
@@ -30653,8 +30653,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            446.0,
-            -182.5
+            447.0,
+            -184.0
           ],
           "fixed": true
         },
@@ -30662,7 +30662,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            446.0,
+            447.0,
             -150.0
           ],
           "fixed": true
@@ -30681,7 +30681,7 @@
           "type": "point",
           "at": [
             450.0,
-            -188.5
+            -184.0
           ],
           "fixed": true
         },
@@ -30901,7 +30901,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            -188.5,
+            -184.0,
             0.0
           ],
           "fixed": true
@@ -30920,7 +30920,7 @@
           "type": "point",
           "at": [
             -150.0,
-            4.0
+            3.0
           ],
           "fixed": true
         },
@@ -30928,8 +30928,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            -182.5,
-            4.0
+            -184.0,
+            3.0
           ],
           "fixed": true
         },
@@ -30937,8 +30937,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            -186.0,
-            7.5
+            -187.0,
+            6.0
           ],
           "fixed": true
         },
@@ -30946,7 +30946,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            -186.0,
+            -187.0,
             40.0
           ],
           "fixed": true
@@ -30965,7 +30965,7 @@
           "type": "point",
           "at": [
             -190.0,
-            1.5
+            6.0
           ],
           "fixed": true
         },
@@ -31185,7 +31185,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            -188.5,
+            -184.0,
             0.0
           ],
           "fixed": true
@@ -31204,7 +31204,7 @@
           "type": "point",
           "at": [
             -150.0,
-            4.0
+            3.0
           ],
           "fixed": true
         },
@@ -31212,8 +31212,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            -182.5,
-            4.0
+            -184.0,
+            3.0
           ],
           "fixed": true
         },
@@ -31221,8 +31221,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            -186.0,
-            7.5
+            -187.0,
+            6.0
           ],
           "fixed": true
         },
@@ -31230,7 +31230,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            -186.0,
+            -187.0,
             40.0
           ],
           "fixed": true
@@ -31249,7 +31249,7 @@
           "type": "point",
           "at": [
             -190.0,
-            1.5
+            6.0
           ],
           "fixed": true
         },
@@ -31469,7 +31469,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            -188.5,
+            -184.0,
             450.0
           ],
           "fixed": true
@@ -31488,7 +31488,7 @@
           "type": "point",
           "at": [
             -150.0,
-            446.0
+            447.0
           ],
           "fixed": true
         },
@@ -31496,8 +31496,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            -182.5,
-            446.0
+            -184.0,
+            447.0
           ],
           "fixed": true
         },
@@ -31505,8 +31505,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            -186.0,
-            442.5
+            -187.0,
+            444.0
           ],
           "fixed": true
         },
@@ -31514,7 +31514,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            -186.0,
+            -187.0,
             410.0
           ],
           "fixed": true
@@ -31533,7 +31533,7 @@
           "type": "point",
           "at": [
             -190.0,
-            448.5
+            444.0
           ],
           "fixed": true
         },
@@ -31753,7 +31753,7 @@
           "id": "p1",
           "type": "point",
           "at": [
-            -188.5,
+            -184.0,
             450.0
           ],
           "fixed": true
@@ -31772,7 +31772,7 @@
           "type": "point",
           "at": [
             -150.0,
-            446.0
+            447.0
           ],
           "fixed": true
         },
@@ -31780,8 +31780,8 @@
           "id": "p4",
           "type": "point",
           "at": [
-            -182.5,
-            446.0
+            -184.0,
+            447.0
           ],
           "fixed": true
         },
@@ -31789,8 +31789,8 @@
           "id": "p5",
           "type": "point",
           "at": [
-            -186.0,
-            442.5
+            -187.0,
+            444.0
           ],
           "fixed": true
         },
@@ -31798,7 +31798,7 @@
           "id": "p6",
           "type": "point",
           "at": [
-            -186.0,
+            -187.0,
             410.0
           ],
           "fixed": true
@@ -31817,7 +31817,7 @@
           "type": "point",
           "at": [
             -190.0,
-            448.5
+            444.0
           ],
           "fixed": true
         },
@@ -32034,43 +32034,7 @@
       "plane": "xy",
       "entities": [
         {
-          "id": "p1",
-          "type": "point",
-          "at": [
-            0.0,
-            -20.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p2",
-          "type": "point",
-          "at": [
-            4.0,
-            -20.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p3",
-          "type": "point",
-          "at": [
-            4.0,
-            4.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p4",
-          "type": "point",
-          "at": [
-            -40.0,
-            4.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p5",
+          "id": "p101",
           "type": "point",
           "at": [
             -40.0,
@@ -32079,94 +32043,115 @@
           "fixed": true
         },
         {
-          "id": "p6",
+          "id": "p102",
           "type": "point",
           "at": [
-            -0.5,
+            0.0,
             0.0
           ],
           "fixed": true
         },
         {
-          "id": "p7",
+          "id": "p103",
           "type": "point",
           "at": [
             0.0,
-            1.5
+            3.0
           ],
           "fixed": true
         },
         {
-          "id": "p8",
+          "id": "p104",
           "type": "point",
           "at": [
-            1.5,
+            -40.0,
+            3.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "c105",
+          "type": "line",
+          "start": "p101",
+          "end": "p102"
+        },
+        {
+          "id": "c106",
+          "type": "line",
+          "start": "p102",
+          "end": "p103"
+        },
+        {
+          "id": "c107",
+          "type": "line",
+          "start": "p103",
+          "end": "p104"
+        },
+        {
+          "id": "c108",
+          "type": "line",
+          "start": "p104",
+          "end": "p101"
+        },
+        {
+          "id": "p111",
+          "type": "point",
+          "at": [
+            0.0,
+            -20.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p112",
+          "type": "point",
+          "at": [
+            4.0,
+            -20.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p113",
+          "type": "point",
+          "at": [
+            4.0,
             0.0
           ],
           "fixed": true
         },
         {
-          "id": "p9",
+          "id": "p114",
           "type": "point",
           "at": [
             0.0,
-            -0.5
+            0.0
           ],
           "fixed": true
         },
         {
-          "id": "c10",
+          "id": "c115",
           "type": "line",
-          "start": "p1",
-          "end": "p2"
+          "start": "p111",
+          "end": "p112"
         },
         {
-          "id": "c11",
+          "id": "c116",
           "type": "line",
-          "start": "p2",
-          "end": "p3"
+          "start": "p112",
+          "end": "p113"
         },
         {
-          "id": "c12",
+          "id": "c117",
           "type": "line",
-          "start": "p3",
-          "end": "p4"
+          "start": "p113",
+          "end": "p114"
         },
         {
-          "id": "c13",
+          "id": "c118",
           "type": "line",
-          "start": "p4",
-          "end": "p5"
-        },
-        {
-          "id": "c14",
-          "type": "line",
-          "start": "p5",
-          "end": "p6"
-        },
-        {
-          "id": "c15",
-          "type": "line",
-          "start": "p6",
-          "end": "p7"
-        },
-        {
-          "id": "c16",
-          "type": "line",
-          "start": "p7",
-          "end": "p8"
-        },
-        {
-          "id": "c17",
-          "type": "line",
-          "start": "p8",
-          "end": "p9"
-        },
-        {
-          "id": "c18",
-          "type": "line",
-          "start": "p9",
-          "end": "p1"
+          "start": "p114",
+          "end": "p111"
         }
       ]
     },
@@ -32178,7 +32163,11 @@
       "profiles": [
         {
           "sketch": "F2176",
-          "region": "r{c10[c18,c11],c11[c10,c12],c12[c11,c13],c13[c12,c14],c14[c13,c15],c15[c14,c16],c16[c15,c17],c17[c16,c18],c18[c17,c10]}"
+          "region": "r{c105[c108,c106+c117+c118],c106[c105+c117+c118,c107],c107[c106,c108],c108[c107,c105]}"
+        },
+        {
+          "sketch": "F2176",
+          "region": "r{c115[c118,c116],c116[c115,c117],c117[c116,c105+c106+c118],c118[c105+c106+c117,c115]}"
         }
       ],
       "start": {
@@ -32474,7 +32463,7 @@
       },
       "operation": "cut",
       "participants": [
-        "F2177.b0"
+        "F2177.b1"
       ]
     },
     {
@@ -32485,43 +32474,16 @@
       "plane": "xy",
       "entities": [
         {
-          "id": "p1",
+          "id": "p101",
           "type": "point",
           "at": [
             450.0,
-            -20.0
+            0.0
           ],
           "fixed": true
         },
         {
-          "id": "p2",
-          "type": "point",
-          "at": [
-            446.0,
-            -20.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p3",
-          "type": "point",
-          "at": [
-            446.0,
-            4.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p4",
-          "type": "point",
-          "at": [
-            490.0,
-            4.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p5",
+          "id": "p102",
           "type": "point",
           "at": [
             490.0,
@@ -32530,94 +32492,106 @@
           "fixed": true
         },
         {
-          "id": "p6",
+          "id": "p103",
           "type": "point",
           "at": [
-            450.5,
+            490.0,
+            3.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p104",
+          "type": "point",
+          "at": [
+            450.0,
+            3.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "c105",
+          "type": "line",
+          "start": "p101",
+          "end": "p102"
+        },
+        {
+          "id": "c106",
+          "type": "line",
+          "start": "p102",
+          "end": "p103"
+        },
+        {
+          "id": "c107",
+          "type": "line",
+          "start": "p103",
+          "end": "p104"
+        },
+        {
+          "id": "c108",
+          "type": "line",
+          "start": "p104",
+          "end": "p101"
+        },
+        {
+          "id": "p111",
+          "type": "point",
+          "at": [
+            446.0,
+            -20.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p112",
+          "type": "point",
+          "at": [
+            450.0,
+            -20.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p113",
+          "type": "point",
+          "at": [
+            450.0,
             0.0
           ],
           "fixed": true
         },
         {
-          "id": "p7",
+          "id": "p114",
           "type": "point",
           "at": [
-            450.0,
-            1.5
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p8",
-          "type": "point",
-          "at": [
-            448.5,
+            446.0,
             0.0
           ],
           "fixed": true
         },
         {
-          "id": "p9",
-          "type": "point",
-          "at": [
-            450.0,
-            -0.5
-          ],
-          "fixed": true
+          "id": "c115",
+          "type": "line",
+          "start": "p111",
+          "end": "p112"
         },
         {
-          "id": "c10",
+          "id": "c116",
           "type": "line",
-          "start": "p1",
-          "end": "p2"
+          "start": "p112",
+          "end": "p113"
         },
         {
-          "id": "c11",
+          "id": "c117",
           "type": "line",
-          "start": "p2",
-          "end": "p3"
+          "start": "p113",
+          "end": "p114"
         },
         {
-          "id": "c12",
+          "id": "c118",
           "type": "line",
-          "start": "p3",
-          "end": "p4"
-        },
-        {
-          "id": "c13",
-          "type": "line",
-          "start": "p4",
-          "end": "p5"
-        },
-        {
-          "id": "c14",
-          "type": "line",
-          "start": "p5",
-          "end": "p6"
-        },
-        {
-          "id": "c15",
-          "type": "line",
-          "start": "p6",
-          "end": "p7"
-        },
-        {
-          "id": "c16",
-          "type": "line",
-          "start": "p7",
-          "end": "p8"
-        },
-        {
-          "id": "c17",
-          "type": "line",
-          "start": "p8",
-          "end": "p9"
-        },
-        {
-          "id": "c18",
-          "type": "line",
-          "start": "p9",
-          "end": "p1"
+          "start": "p114",
+          "end": "p111"
         }
       ]
     },
@@ -32629,7 +32603,11 @@
       "profiles": [
         {
           "sketch": "F2182",
-          "region": "r{c10[c18,c11],c11[c10,c12],c12[c11,c13],c13[c12,c14],c14[c13,c15],c15[c14,c16],c16[c15,c17],c17[c16,c18],c18[c17,c10]}"
+          "region": "r{c105[c108+c116+c117,c106],c106[c105,c107],c107[c106,c108],c108[c107,c105+c116+c117]}"
+        },
+        {
+          "sketch": "F2182",
+          "region": "r{c115[c118,c116],c116[c115,c105+c108+c117],c117[c105+c108+c116,c118],c118[c117,c115]}"
         }
       ],
       "start": {
@@ -32820,7 +32798,7 @@
       },
       "operation": "cut",
       "participants": [
-        "F2183.b0"
+        "F2183.b1"
       ]
     },
     {
@@ -32936,43 +32914,34 @@
       "plane": "xy",
       "entities": [
         {
-          "id": "p1",
-          "type": "point",
-          "at": [
-            0.0,
-            470.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p2",
-          "type": "point",
-          "at": [
-            4.0,
-            470.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p3",
-          "type": "point",
-          "at": [
-            4.0,
-            446.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p4",
+          "id": "p101",
           "type": "point",
           "at": [
             -40.0,
-            446.0
+            447.0
           ],
           "fixed": true
         },
         {
-          "id": "p5",
+          "id": "p102",
+          "type": "point",
+          "at": [
+            0.0,
+            447.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p103",
+          "type": "point",
+          "at": [
+            0.0,
+            450.0
+          ],
+          "fixed": true
+        },
+        {
+          "id": "p104",
           "type": "point",
           "at": [
             -40.0,
@@ -32981,94 +32950,88 @@
           "fixed": true
         },
         {
-          "id": "p6",
+          "id": "c105",
+          "type": "line",
+          "start": "p101",
+          "end": "p102"
+        },
+        {
+          "id": "c106",
+          "type": "line",
+          "start": "p102",
+          "end": "p103"
+        },
+        {
+          "id": "c107",
+          "type": "line",
+          "start": "p103",
+          "end": "p104"
+        },
+        {
+          "id": "c108",
+          "type": "line",
+          "start": "p104",
+          "end": "p101"
+        },
+        {
+          "id": "p111",
           "type": "point",
           "at": [
-            -0.5,
+            0.0,
             450.0
           ],
           "fixed": true
         },
         {
-          "id": "p7",
+          "id": "p112",
           "type": "point",
           "at": [
-            0.0,
-            448.5
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p8",
-          "type": "point",
-          "at": [
-            1.5,
+            4.0,
             450.0
           ],
           "fixed": true
         },
         {
-          "id": "p9",
+          "id": "p113",
           "type": "point",
           "at": [
-            0.0,
-            450.5
+            4.0,
+            470.0
           ],
           "fixed": true
         },
         {
-          "id": "c10",
-          "type": "line",
-          "start": "p1",
-          "end": "p2"
+          "id": "p114",
+          "type": "point",
+          "at": [
+            0.0,
+            470.0
+          ],
+          "fixed": true
         },
         {
-          "id": "c11",
+          "id": "c115",
           "type": "line",
-          "start": "p2",
-          "end": "p3"
+          "start": "p111",
+          "end": "p112"
         },
         {
-          "id": "c12",
+          "id": "c116",
           "type": "line",
-          "start": "p3",
-          "end": "p4"
+          "start": "p112",
+          "end": "p113"
         },
         {
-          "id": "c13",
+          "id": "c117",
           "type": "line",
-          "start": "p4",
-          "end": "p5"
+          "start": "p113",
+          "end": "p114"
         },
         {
-          "id": "c14",
+          "id": "c118",
           "type": "line",
-          "start": "p5",
-          "end": "p6"
-        },
-        {
-          "id": "c15",
-          "type": "line",
-          "start": "p6",
-          "end": "p7"
-        },
-        {
-          "id": "c16",
-          "type": "line",
-          "start": "p7",
-          "end": "p8"
-        },
-        {
-          "id": "c17",
-          "type": "line",
-          "start": "p8",
-          "end": "p9"
-        },
-        {
-          "id": "c18",
-          "type": "line",
-          "start": "p9",
-          "end": "p1"
+          "start": "p114",
+          "end": "p111"
         }
       ]
     },
@@ -33080,7 +33043,11 @@
       "profiles": [
         {
           "sketch": "F2188",
-          "region": "r{c10[c18,c11],c11[c10,c12],c12[c11,c13],c13[c12,c14],c14[c13,c15],c15[c14,c16],c16[c15,c17],c17[c16,c18],c18[c17,c10]}"
+          "region": "r{c105[c108,c106],c106[c105,c107+c115+c118],c107[c106+c115+c118,c108],c108[c107,c105]}"
+        },
+        {
+          "sketch": "F2188",
+          "region": "r{c115[c106+c107+c118,c116],c116[c115,c117],c117[c116,c118],c118[c117,c106+c107+c115]}"
         }
       ],
       "start": {
@@ -33376,7 +33343,7 @@
       },
       "operation": "cut",
       "participants": [
-        "F2189.b0"
+        "F2189.b1"
       ]
     },
     {
@@ -33387,43 +33354,25 @@
       "plane": "xy",
       "entities": [
         {
-          "id": "p1",
+          "id": "p101",
           "type": "point",
           "at": [
             450.0,
-            470.0
+            447.0
           ],
           "fixed": true
         },
         {
-          "id": "p2",
-          "type": "point",
-          "at": [
-            446.0,
-            470.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p3",
-          "type": "point",
-          "at": [
-            446.0,
-            446.0
-          ],
-          "fixed": true
-        },
-        {
-          "id": "p4",
+          "id": "p102",
           "type": "point",
           "at": [
             490.0,
-            446.0
+            447.0
           ],
           "fixed": true
         },
         {
-          "id": "p5",
+          "id": "p103",
           "type": "point",
           "at": [
             490.0,
@@ -33432,94 +33381,97 @@
           "fixed": true
         },
         {
-          "id": "p6",
+          "id": "p104",
           "type": "point",
           "at": [
-            450.5,
+            450.0,
             450.0
           ],
           "fixed": true
         },
         {
-          "id": "p7",
-          "type": "point",
-          "at": [
-            450.0,
-            448.5
-          ],
-          "fixed": true
+          "id": "c105",
+          "type": "line",
+          "start": "p101",
+          "end": "p102"
         },
         {
-          "id": "p8",
+          "id": "c106",
+          "type": "line",
+          "start": "p102",
+          "end": "p103"
+        },
+        {
+          "id": "c107",
+          "type": "line",
+          "start": "p103",
+          "end": "p104"
+        },
+        {
+          "id": "c108",
+          "type": "line",
+          "start": "p104",
+          "end": "p101"
+        },
+        {
+          "id": "p111",
           "type": "point",
           "at": [
-            448.5,
+            446.0,
             450.0
           ],
           "fixed": true
         },
         {
-          "id": "p9",
+          "id": "p112",
           "type": "point",
           "at": [
             450.0,
-            450.5
+            450.0
           ],
           "fixed": true
         },
         {
-          "id": "c10",
-          "type": "line",
-          "start": "p1",
-          "end": "p2"
+          "id": "p113",
+          "type": "point",
+          "at": [
+            450.0,
+            470.0
+          ],
+          "fixed": true
         },
         {
-          "id": "c11",
-          "type": "line",
-          "start": "p2",
-          "end": "p3"
+          "id": "p114",
+          "type": "point",
+          "at": [
+            446.0,
+            470.0
+          ],
+          "fixed": true
         },
         {
-          "id": "c12",
+          "id": "c115",
           "type": "line",
-          "start": "p3",
-          "end": "p4"
+          "start": "p111",
+          "end": "p112"
         },
         {
-          "id": "c13",
+          "id": "c116",
           "type": "line",
-          "start": "p4",
-          "end": "p5"
+          "start": "p112",
+          "end": "p113"
         },
         {
-          "id": "c14",
+          "id": "c117",
           "type": "line",
-          "start": "p5",
-          "end": "p6"
+          "start": "p113",
+          "end": "p114"
         },
         {
-          "id": "c15",
+          "id": "c118",
           "type": "line",
-          "start": "p6",
-          "end": "p7"
-        },
-        {
-          "id": "c16",
-          "type": "line",
-          "start": "p7",
-          "end": "p8"
-        },
-        {
-          "id": "c17",
-          "type": "line",
-          "start": "p8",
-          "end": "p9"
-        },
-        {
-          "id": "c18",
-          "type": "line",
-          "start": "p9",
-          "end": "p1"
+          "start": "p114",
+          "end": "p111"
         }
       ]
     },
@@ -33531,7 +33483,11 @@
       "profiles": [
         {
           "sketch": "F2194",
-          "region": "r{c10[c18,c11],c11[c10,c12],c12[c11,c13],c13[c12,c14],c14[c13,c15],c15[c14,c16],c16[c15,c17],c17[c16,c18],c18[c17,c10]}"
+          "region": "r{c105[c108,c106],c106[c105,c107],c107[c106,c108+c115+c116],c108[c107+c115+c116,c105]}"
+        },
+        {
+          "sketch": "F2194",
+          "region": "r{c115[c118,c107+c108+c116],c116[c107+c108+c115,c117],c117[c116,c118],c118[c117,c115]}"
         }
       ],
       "start": {
@@ -33722,7 +33678,7 @@
       },
       "operation": "cut",
       "participants": [
-        "F2195.b0"
+        "F2195.b1"
       ]
     },
     {
@@ -51272,22 +51228,42 @@
     },
     {
       "uid": "F2177.b0",
-      "name": "Splice_Angle_FL",
+      "name": "Splice_Plate_FL_40x3",
+      "appearance": "steel_satin"
+    },
+    {
+      "uid": "F2177.b1",
+      "name": "Splice_Plate_FL_20x4",
       "appearance": "steel_satin"
     },
     {
       "uid": "F2183.b0",
-      "name": "Splice_Angle_FR",
+      "name": "Splice_Plate_FR_20x4",
+      "appearance": "steel_satin"
+    },
+    {
+      "uid": "F2183.b1",
+      "name": "Splice_Plate_FR_40x3",
       "appearance": "steel_satin"
     },
     {
       "uid": "F2189.b0",
-      "name": "Splice_Angle_RL",
+      "name": "Splice_Plate_RL_40x3",
+      "appearance": "steel_satin"
+    },
+    {
+      "uid": "F2189.b1",
+      "name": "Splice_Plate_RL_20x4",
       "appearance": "steel_satin"
     },
     {
       "uid": "F2195.b0",
-      "name": "Splice_Angle_RR",
+      "name": "Splice_Plate_RR_20x4",
+      "appearance": "steel_satin"
+    },
+    {
+      "uid": "F2195.b1",
+      "name": "Splice_Plate_RR_40x3",
       "appearance": "steel_satin"
     },
     {
